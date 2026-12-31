@@ -1,6 +1,8 @@
 # A-41 Crosscut
 
-The **A-41 Crosscut** is a proposed Rank 3 PALA light strike aircraft for *Nuclear Option*. Its single continuous wing pivots above the fuselage through 55°, moving the port tip forward and the starboard tip aft. The pilot sweeps the wing for a high-speed dash and opens it before turning. The weapons stations stay fixed.
+The **A-41 Crosscut** is a proposed Rank 3 light strike aircraft for *Nuclear Option*. Its single continuous wing pivots above the fuselage through 55°, moving the port tip forward and the starboard tip aft. The pilot sweeps the wing for a high-speed dash and opens it before turning. The weapons stations stay fixed.
+
+[![A-41 Crosscut in plan, front and port views, with dimensions, a human figure for scale and the wing swept to 55°](docs/A-41-Crosscut-Three-View.png)](docs/A-41-Crosscut-Three-View.png)
 
 **[Read the A-41 Crosscut design study](docs/A-41-Crosscut-Design.pdf)** · PDF · 8 pages · Rev A · 30 December 2026
 
@@ -10,6 +12,7 @@ This repository contains an unofficial design concept. There is no playable buil
 
 | Parameter | Value |
 | --- | --- |
+| Faction | Any |
 | Crew | One pilot |
 | Airframe price | $72 million |
 | Length | 14.00 m |
